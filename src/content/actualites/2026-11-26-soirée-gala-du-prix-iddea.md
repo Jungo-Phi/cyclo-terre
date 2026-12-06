@@ -7,6 +7,8 @@ photoAlt: Youri Vezza et Arnaud Jungo assis sur le Cyclo-Terre avec le 2ème pri
 brouillon: false
 ---
 
+photographe : Luly Glez
+
 Le jeudi 26 novembre 2026 à eu lieu la soirée de gala du Prix IDDEA au Palladium.
 
 Youri Vezza et Arnaud Jungo ont reçu le 2ème prix IDDEA de CHF 10'000 offert par la fédération des entreprises romandes.
